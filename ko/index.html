@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<!--timestamp=1798085286-->
+<!--timestamp=1798170831-->
 
 <head>
   <meta charset="UTF-8">
@@ -68,14 +68,14 @@
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Ruby 4.1, 출시되었나요?" />
-  <meta property="og:description" content="Ruby 4.1 출시까지 1일 남았습니다! #released.info" />
+  <meta property="og:description" content="Ruby 4.1 버전은 출시되지 않았습니다. 아직 기다리는 중! #released.info" />
   <meta property="og:image" content="https://released.info/assets/img/technologies/ruby/ruby-logo.png" />
 
   <!-- twitter -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="ReleasedInfo" />
   <meta name="twitter:title" content="Ruby 4.1, 출시되었나요?" />
-  <meta name="twitter:description" content="Ruby 4.1 출시까지 1일 남았습니다! #released.info" />
+  <meta name="twitter:description" content="Ruby 4.1 버전은 출시되지 않았습니다. 아직 기다리는 중! #released.info" />
   <meta name="twitter:image" content="https://released.info/assets/img/technologies/ruby/ruby-logo.png" />
 
   <meta name="url" content="https://is.ruby.released.info/ko/" />
@@ -92,7 +92,7 @@
 
 <body>
 
-  <input id="released-days" type="hidden" value="1" />
+  <input id="released-days" type="hidden" value="0" />
 
   <details class="language-menu">
     <summary aria-label="언어: 한국어"><i class="bi bi-globe"></i> <span>한국어</span></summary>
@@ -177,13 +177,11 @@
             <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
 
             
-            <span>
-              <div class="odometer-content" id="counter">
-                <div id="odometer"></div>
-              </div>
-            </span>
-            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
             
+            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
+            <span>
+              <div class="white-box" id="not-yet">아직이에요</div>
+            </span>
             
 
             <!-- END -->

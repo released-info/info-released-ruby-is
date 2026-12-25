@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--timestamp=1798085286-->
+<!--timestamp=1798170831-->
 
 <head>
   <meta charset="UTF-8">
@@ -68,14 +68,14 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Is Ruby 4.1 Released?" />
-  <meta property="og:description" content="Ruby 4.1 will be released in 1 days! #released.info" />
+  <meta property="og:description" content="Ruby 4.1 is not released. Still waiting! #released.info" />
   <meta property="og:image" content="https://released.info/assets/img/technologies/ruby/ruby-logo.png" />
 
   <!-- twitter -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="ReleasedInfo" />
   <meta name="twitter:title" content="Is Ruby 4.1 Released?" />
-  <meta name="twitter:description" content="Ruby 4.1 will be released in 1 days! #released.info" />
+  <meta name="twitter:description" content="Ruby 4.1 is not released. Still waiting! #released.info" />
   <meta name="twitter:image" content="https://released.info/assets/img/technologies/ruby/ruby-logo.png" />
 
   <meta name="url" content="https://is.ruby.released.info" />
@@ -92,7 +92,7 @@
 
 <body>
 
-  <input id="released-days" type="hidden" value="1" />
+  <input id="released-days" type="hidden" value="0" />
 
   <details class="language-menu">
     <summary aria-label="Language: English"><i class="bi bi-globe"></i> <span>English</span></summary>
@@ -177,13 +177,11 @@
             <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
 
             
-            <span>
-              <div class="odometer-content" id="counter">
-                <div id="odometer"></div>
-              </div>
-            </span>
-            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
             
+            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
+            <span>
+              <div class="white-box" id="not-yet">Not Yet</div>
+            </span>
             
 
             <!-- END -->
