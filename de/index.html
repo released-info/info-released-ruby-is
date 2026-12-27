@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de">
-<!--timestamp=1798256993-->
+<!--timestamp=1798341816-->
 
 <head>
   <meta charset="UTF-8">
@@ -212,26 +212,20 @@
     <section class="features-section">
       <div class="container-lg">
         <h2>
-          Ruby 4.1 im Überblick
+          Ruby 4.2 im Überblick
         </h2>
         <div class="row mb-5">
           <div class="col-md-5">
 
             <ul>
               <li>
-                Garbage Collection pro Ractor
+                Der standardmäßige Garbage Collector verwendet jetzt einen Bump-Pointer-Allocator
               </li>
             </ul>
 
             <ul>
               <li>
-                Bump-Pointer-Allocator für den Standard-GC
-              </li>
-            </ul>
-
-            <ul>
-              <li>
-                Module#descendants und Integer#bit_count
+                Psych löst einen Fehler aus, wenn Merge-Keys mehr als 1,000,000 Einträge kopieren
               </li>
             </ul>
 
@@ -239,23 +233,13 @@
           <div class="col-md-5">
             <ul>
               <li>
-                String#tr akzeptiert einen Hash, neu: Range#clamp
-              </li>
-            </ul>
-            <ul>
-              <li>
-                Alle Regexp-Instanzen sind eingefroren (frozen)
-              </li>
-            </ul>
-            <ul>
-              <li>
-                Kernel#autoload_relative und Proc#refined
+                Ractors sind stabiler, leistungsfähiger und besser nutzbar
               </li>
             </ul>
           </div>
         </div>
         <div class="text-center">
-          <a target="_blank" href="https://github.com/ruby/ruby/blob/master/NEWS.md" class="btn btn-primary btn-lg">Weiterlesen</a>
+          <a target="_blank" href="https://raw.githubusercontent.com/ruby/ruby/master/NEWS.md" class="btn btn-primary btn-lg">Weiterlesen</a>
         </div>
       </div>
       <div class="logo-container">

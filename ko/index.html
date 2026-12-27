@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
-<!--timestamp=1798256993-->
+<!--timestamp=1798341816-->
 
 <head>
   <meta charset="UTF-8">
@@ -212,26 +212,20 @@
     <section class="features-section">
       <div class="container-lg">
         <h2>
-          Ruby 4.1 살펴보기
+          Ruby 4.2 살펴보기
         </h2>
         <div class="row mb-5">
           <div class="col-md-5">
 
             <ul>
               <li>
-                Ractor별 가비지 컬렉션
+                기본 garbage collector가 bump pointer allocator로 전환됨
               </li>
             </ul>
 
             <ul>
               <li>
-                기본 GC의 범프 포인터 할당자
-              </li>
-            </ul>
-
-            <ul>
-              <li>
-                Module#descendants 및 Integer#bit_count
+                Psych는 merge keys가 1,000,000개를 초과하는 항목을 복사할 때 오류를 발생시킴
               </li>
             </ul>
 
@@ -239,23 +233,13 @@
           <div class="col-md-5">
             <ul>
               <li>
-                String#tr의 Hash 인자 지원, 새로운 Range#clamp
-              </li>
-            </ul>
-            <ul>
-              <li>
-                모든 Regexp 인스턴스 동결(frozen)
-              </li>
-            </ul>
-            <ul>
-              <li>
-                Kernel#autoload_relative 및 Proc#refined
+                Ractors가 더 안정적이고 성능이 좋으며 사용하기 쉬워짐
               </li>
             </ul>
           </div>
         </div>
         <div class="text-center">
-          <a target="_blank" href="https://github.com/ruby/ruby/blob/master/NEWS.md" class="btn btn-primary btn-lg">더 읽기</a>
+          <a target="_blank" href="https://raw.githubusercontent.com/ruby/ruby/master/NEWS.md" class="btn btn-primary btn-lg">더 읽기</a>
         </div>
       </div>
       <div class="logo-container">

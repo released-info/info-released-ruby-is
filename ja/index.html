@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-<!--timestamp=1798256993-->
+<!--timestamp=1798341816-->
 
 <head>
   <meta charset="UTF-8">
@@ -212,26 +212,20 @@
     <section class="features-section">
       <div class="container-lg">
         <h2>
-          Ruby 4.1の見どころ
+          Ruby 4.2の見どころ
         </h2>
         <div class="row mb-5">
           <div class="col-md-5">
 
             <ul>
               <li>
-                Ractorごとのガベージコレクション
+                デフォルトのガベージコレクターが bump pointer アロケーターに切り替わった
               </li>
             </ul>
 
             <ul>
               <li>
-                デフォルトGCのバンプポインターアロケーター
-              </li>
-            </ul>
-
-            <ul>
-              <li>
-                Module#descendantsとInteger#bit_count
+                Psych は merge keys が 1,000,000 件を超えるエントリをコピーするとエラーを発生させる
               </li>
             </ul>
 
@@ -239,23 +233,13 @@
           <div class="col-md-5">
             <ul>
               <li>
-                String#trがHashを受け付け、Range#clampを新たに追加
-              </li>
-            </ul>
-            <ul>
-              <li>
-                すべてのRegexpインスタンスがfreeze済みに
-              </li>
-            </ul>
-            <ul>
-              <li>
-                Kernel#autoload_relativeとProc#refined
+                Ractors がより安定し、高性能で使いやすくなった
               </li>
             </ul>
           </div>
         </div>
         <div class="text-center">
-          <a target="_blank" href="https://github.com/ruby/ruby/blob/master/NEWS.md" class="btn btn-primary btn-lg">続きを読む</a>
+          <a target="_blank" href="https://raw.githubusercontent.com/ruby/ruby/master/NEWS.md" class="btn btn-primary btn-lg">続きを読む</a>
         </div>
       </div>
       <div class="logo-container">

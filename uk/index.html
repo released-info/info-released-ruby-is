@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="uk">
-<!--timestamp=1798256993-->
+<!--timestamp=1798341816-->
 
 <head>
   <meta charset="UTF-8">
@@ -212,26 +212,20 @@
     <section class="features-section">
       <div class="container-lg">
         <h2>
-          Знайомтеся: Ruby 4.1
+          Знайомтеся: Ruby 4.2
         </h2>
         <div class="row mb-5">
           <div class="col-md-5">
 
             <ul>
               <li>
-                Окреме збирання сміття для кожного Ractor
+                Стандартний garbage collector перейшов на bump pointer алокатор
               </li>
             </ul>
 
             <ul>
               <li>
-                Bump-pointer-алокатор для типового GC
-              </li>
-            </ul>
-
-            <ul>
-              <li>
-                Module#descendants та Integer#bit_count
+                Psych викидає помилку, коли merge keys копіюють понад 1,000,000 записів
               </li>
             </ul>
 
@@ -239,23 +233,13 @@
           <div class="col-md-5">
             <ul>
               <li>
-                String#tr приймає Hash, новий Range#clamp
-              </li>
-            </ul>
-            <ul>
-              <li>
-                Усі екземпляри Regexp заморожено
-              </li>
-            </ul>
-            <ul>
-              <li>
-                Kernel#autoload_relative і Proc#refined
+                Ractors стали стабільнішими, продуктивнішими та зручнішими
               </li>
             </ul>
           </div>
         </div>
         <div class="text-center">
-          <a target="_blank" href="https://github.com/ruby/ruby/blob/master/NEWS.md" class="btn btn-primary btn-lg">Читати далі</a>
+          <a target="_blank" href="https://raw.githubusercontent.com/ruby/ruby/master/NEWS.md" class="btn btn-primary btn-lg">Читати далі</a>
         </div>
       </div>
       <div class="logo-container">
